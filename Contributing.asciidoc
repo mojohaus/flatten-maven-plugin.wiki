@@ -1,0 +1,32 @@
+:toc: macro
+toc::[]
+
+= Contributing Guidelines
+
+Great to see you here. We appreciate your contribution and thank you for any kind of feedback or help.
+However, please read the following guidelines to avoid that things go wrong and you waste time.
+
+== Create issues
+
+If you find bugs or have a great idea for a new feature please file an issue. Here are some general hints about issues:
+
+* Do not misuse issues for asking questions. Questions should be asked via https://groups.google.com/forum/#!forum/mojohaus-dev[mojohaus-dev group]
+* First search if the same issue may already exist and comment on that instead of creating a duplicate
+* Include details to understand the issue (affected version, stacktrace, screenshot, etc.)
+* Describe the expected behavior
+* Use proper https://guides.github.com/features/mastering-markdown/[syntax] to mark code snipplets, bullet lists, stacktraces, etc. (nice to have)
+* Now you are ready to go for searching and filing link:../issues[Issues]
+
+== Contribute Code
+
+Your help is of extraordinary value if you can provide working fixes, enhancements or tests. However, first consider:
+
+* This project is available under link:../blob/master/LICENSE.txt[Apache Software License 2.0] and you have to agree that your contribution will also be subject to that license.
+* Before you plan to contribute code consider to communicate with an issue. E.g. before you provide a bugfix always create a bug issue before (see above). This is not required but heavily suggested and can prevent that two users work on the same thing in parallel, etc.
+* There is a separate maintenance branch for bugfix releases. Ideally consider the right branch to https://help.github.com/articles/fork-a-repo/[fork]
+* Please consider the http://www.mojohaus.org/development/guidelines.html[Development Guidelines] for your code changes.
+* When you commit associate your commit-message with the according issue (e.g. `#1234: bug with xyz fixed via abc`)
+* Once you have done your changes, verify that the build and tests succeed via `mvn clean install`.
+* Then you are ready to submit your changes as https://help.github.com/articles/about-pull-requests/[Pull-Request]
+* Please use a brief but expressive title and a comment to tell us about your changes.
+* See also http://www.mojohaus.org/contribution/submitting-a-patch.html[Submitting a Patch]
