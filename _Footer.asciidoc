@@ -1,0 +1,1 @@
+Licensed under link:../blob/master/LICENSE.txt[Apache Software License 2.0]
