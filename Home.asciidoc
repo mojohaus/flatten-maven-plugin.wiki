@@ -1,6 +1,6 @@
 = Welcome to MojoHaus Flatten Maven Plugin
 
-This project provides a maven plugin that aims to make your development and especially the release and deployment if your own maven projects easier. Many developers want to simplify the development and avoid redundancies and maintenance overhead. This is what maven is actually about. However, maven (so far) does not really distinguish between the development view and the consumer view of a POM.
+This project provides a maven plugin that aims to make your development and especially the release and deployment of your own maven projects easier. Many developers want to simplify the development and avoid redundancies and maintenance overhead. This is what maven is actually about. However, maven (so far) does not really distinguish between the development view and the consumer view of a POM.
 
 == Consumer View
 A consumer is someone who is using your released code artifact e.g. as a library. He will get it from the maven repository including the POM as `«artifactId»-«version».pom`. However, the consumer most likely does not care about test-dependencies, parent-POM structures, developer details, deployment URLs, maven site config, development specific profiles, etc. The really important infos are the GAV-coordinates together with the required dependencies for the usage. Therefore a regular POM is totally overblown.
