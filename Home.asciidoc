@@ -1,2 +1,11 @@
-= Welcome to the flatten-maven-plugin wiki!
+= Welcome to MojoHaus Flatten Maven Plugin
 
+This project provides a maven plugin that aims to make your development and especially the release and deployment if your own maven projects easier. Many developers want to simplify the development and avoid redundancies and maintenance overhead. This is what maven is actually about. However, maven (so far) does not really distinguish between the development view and the consumer view of a POM.
+
+== Consumer View
+A consumer is someone who is using your released code artifact e.g. as a library. He will get it from the maven repository including the POM as `«artifactId»-«version».pom`. However, the consumer most likely does not care about test-dependencies, parent-POM structures, developer details, deployment URLs, maven site config, development specific profiles, etc. The really important infos are the GAV-coordinates together with the required dependencies for the usage. Therefore a regular POM is totally overblown.
+
+== Development View
+The development view is the local `pom.xml` file where you want to configure many details including fine grained project details, development or environment specific profiles, test-dependencies, use POM inheritance, variables, etc.
+If you have complex multi-module projects you often want to have many or most likely all of your modules being released with the same version. The "classical" approach is to put that version into every `pom.xml` file throughout your build. With this plugin you can have it in a single variable located in your top-level POM (see http://www.mojohaus.org/flatten-maven-plugin/examples/example-central-version.html[central version example]). When you install or deploy your project (and modules) the plugin will generate a so called _flattened POM_ from your local `pom.xml` and install/deploy that one instead. This flattened POM will have variables resolved in GAV-coordinates and developer-details stripped off.
+For further details please consult our http://www.mojohaus.org/flatten-maven-plugin/[maven site].
